@@ -1,0 +1,1 @@
+Aqui está a Análise Critica do Framework.
