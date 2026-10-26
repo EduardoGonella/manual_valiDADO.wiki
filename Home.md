@@ -1,4 +1,4 @@
-Bem vindo ao manual do framework ValiDADO.
+Bem vindo ao manual do framework ValiDADO! Aqui você vai aprender a usar o nosso framework como um auxilio na validação e tratamento de incosistências em um banco de dados SQL. Clique nas opções no sumário abaixo para começar!
 
 ***
 
