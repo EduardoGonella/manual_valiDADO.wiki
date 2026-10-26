@@ -1,0 +1,1 @@
+Aqui está o Tutorial Prático da plataforma.
