@@ -1,0 +1,1 @@
+Aqui está a arquitetura do framework
