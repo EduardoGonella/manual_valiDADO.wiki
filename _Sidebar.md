@@ -1,2 +1,6 @@
 * [[home]]
 * [[Visão geral]]
+* [[Arquitetura]]
+* [[Instalação e Setup]]
+* [[Tutorial Pratico]]
+* [[Análise Critica]]
