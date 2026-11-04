@@ -1,4 +1,3 @@
-## 2 - Arquitetura<br><br>
 <br>
 
 ### Como o Framework funciona por dentro? 
