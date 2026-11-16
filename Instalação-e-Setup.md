@@ -1,10 +1,3 @@
-<h1>Framework ValiDADO</h1>
-
-<p>
-  ValiDADO é um framework PHP que carrega os dados do banco de dados e permite aplicar validações sobre eles.
-  Este guia prepara o ambiente e termina no momento em que o objeto <code>ValiDADO</code> é criado.
-</p>
-
 <h2>Requisitos</h2>
 
 <ul>
@@ -14,20 +7,14 @@
 </ul>
 
 <p>
-  O projeto não usa Composer: as classes necessárias são incluídas pelos próprios arquivos PHP.
+  Não depende de um servidor web específico: você pode usar o ambiente PHP de sua preferência.
 </p>
 
 <h2>Instalação</h2>
 
 <ol>
   <li>
-    Instale e inicie o Apache e o MySQL/MariaDB.
-    No Windows, você pode usar o XAMPP.
-  </li>
-  <li>
-    Coloque a pasta do projeto no diretório servido pelo Apache.
-    Por exemplo:
-    <pre><code class="language-text">C:\xampp\htdocs\fwkvalidado</code></pre>
+    Coloque a pasta do projeto no local de onde o seu ambiente PHP executa os arquivos.
   </li>
   <li>
     Tenha disponível o banco de dados MySQL/MariaDB cujas tabelas você deseja validar.
@@ -64,7 +51,7 @@ require_once(__DIR__ . "/fwk/ValiDADO.php");
 $validado = new ValiDADO();</code></pre>
 
 <p>
-  Abra o arquivo pelo servidor local, por exemplo em <code>http://localhost/fwkvalidado/exemplo.php</code>.
+  Execute o arquivo no seu ambiente PHP, seja pelo navegador, seja pela linha de comando.
   Se a conexão estiver configurada e o banco estiver disponível, a linha <code>new ValiDADO()</code> cria o objeto.
 </p>
 
