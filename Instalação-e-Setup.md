@@ -22,21 +22,6 @@
   </li>
 </ol>
 
-<h2>Configuração da conexão</h2>
-
-<p>
-  Abra <code>util/config.php</code> e informe os dados de acesso ao banco que será validado:
-</p>
-
-<pre><code class="language-php">define("DB_HOST", "localhost");
-define("DB_NAME", "seu_banco");
-define("DB_USER", "root");
-define("DB_PASSWORD", "");</code></pre>
-
-<p>
-  Altere host, nome do banco, usuário e senha conforme a sua configuração local.
-  O valor de <code>DB_NAME</code> deve ser o nome do banco que o framework vai consultar.
-</p>
 
 <h2>Criar o objeto <code>ValiDADO</code></h2>
 
