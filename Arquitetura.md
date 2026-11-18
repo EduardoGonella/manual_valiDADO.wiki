@@ -14,7 +14,7 @@
 <ol>
   <li>Criação da instância da classe valiDADO</li>
   <li>Framework estabelece conexão com o banco</li>
-  <li>Usuário usa o método <code>definirRegras()</code> para criar as regras</li>
+  <li>Usuário usa o método <code>definirRegras()</code> para selecionar as regras</li>
   <li>Usuário usa o método <code>validar($tabela, $atributo)</code> para começar a análise</li>
   <li>Validador verifica os dados com base nas regras</li>
   <li>Inconsistências são registradas em objetos Erro</li>
