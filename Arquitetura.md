@@ -3,7 +3,7 @@
 <p>
   O <strong>ValiDADO</strong> funciona como um inspetor de qualidade de dados através de um fluxo sequencial.
   Em primeira instância, o usuário define as regras e critérios que a informação deve seguir.
-  Posteriormente, o framework estabelece conexão com o banco de dados, consulta as tabelas selecionadas e o validador confere os registros com base nas regras estabelecidas.
+  Posteriormente, o framework estabelece conexão com o banco de dados, consulta uma tabela selecionada e o validador confere os registros com base nas regras estabelecidas.
   Cada inconsistência identificada é registrada em um objeto de erro e, por fim, o framework retorna essa relação organizada de problemas, oferecendo opcionalmente um dashboard para visualização dos resultados.
 </p>
 
