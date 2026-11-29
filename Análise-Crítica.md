@@ -1,5 +1,3 @@
-# 5. Análise Crítica
-
 <h2>Vale a pena utilizar o ValiDADO?</h2>
 
 <p>
