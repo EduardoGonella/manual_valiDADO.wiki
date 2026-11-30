@@ -4,7 +4,7 @@
   O <strong>ValiDADO</strong> funciona como um inspetor de qualidade de dados através de um fluxo sequencial.
   Em primeira instância, o usuário define as regras e critérios que a informação deve seguir.
   Posteriormente, o framework estabelece conexão com o banco de dados, consulta uma tabela selecionada e o validador confere os registros com base nas regras estabelecidas.
-  Cada inconsistência identificada é registrada em um objeto de erro e, por fim, o framework retorna essa relação organizada de problemas, oferecendo opcionalmente um dashboard para visualização dos resultados.
+  Cada inconsistência identificada é registrada em um array associativo de erros e, por fim, o framework retorna essa relação organizada de problemas, oferecendo opcionalmente um dashboard para visualização dos resultados.
 </p>
 
 <hr>
@@ -17,7 +17,7 @@
   <li>Usuário usa o método <code>definirRegras()</code> para selecionar as regras</li>
   <li>Usuário usa o método <code>validar($tabela, $atributo)</code> para começar a análise</li>
   <li>Validador verifica os dados com base nas regras</li>
-  <li>Inconsistências são registradas em objetos Erro</li>
+  <li>Inconsistências são registradas em um array associativo de erros</li>
   <li>Framework retorna os resultados</li>
   <li>(Opcional) Dashboard apresenta as inconsistências</li>
 </ol>
