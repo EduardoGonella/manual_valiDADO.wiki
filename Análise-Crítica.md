@@ -59,9 +59,6 @@
     <strong>Validação de uma regra por vez:</strong> o método <code>definirRegras()</code> acumula as regras para a simulação, mas o método <code>validar()</code> utiliza apenas a última regra definida, exigindo que o usuário chame <code>definirRegras()</code> novamente antes de cada validação.
   </li>
   <li>
-    <strong>Regra desconhecida sem aviso:</strong> se o tipo da regra for digitado incorretamente, o método <code>validar()</code> retorna <code>null</code> em vez de informar o erro.
-  </li>
-  <li>
     <strong>Limitações na simulação:</strong> apenas as regras <code>trim</code>, <code>normCase</code>, <code>minlen</code> e <code>maxlen</code> possuem simulação. Nas demais, o valor corrigido aparece em branco no dashboard. Além disso, <code>normCase</code> só pode ser usada na simulação, e não no método <code>validar()</code>.
   </li>
   <li>
